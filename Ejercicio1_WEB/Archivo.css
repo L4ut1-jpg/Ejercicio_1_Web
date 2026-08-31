@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.Contenido {
+    background-image: url(img/cheto2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenedor1 {
+    background-color: rgba(250, 235, 215, 0.4); 
+    width: 100%;
+    max-width: 900px;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.grilla-memes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); 
+    gap: 15px;
+    width: 100%;
+    justify-items: center;
+}
+
+.caja_1, .caja_2, .caja_3, .caja_4, 
+.caja_5, .caja_6, .caja_7, .caja_8, 
+.caja_9, .caja_10, .caja_11, .caja_12 {
+    width: 130px;
+    height: 130px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 8px;
+}
+
+.grilla-memes a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+    text-align: center;
+    font-size: 14px;
+}
+
+.caja_1 { background-image: url(img/chill_guy.jpg); }
+.caja_2 { background-image: url(img/Starman.jpg); }
+.caja_3 { background-image: url(img/floppa.jpg); }
+.caja_4 { background-image: url(img/gato_risa.jpg); }
+.caja_5 { background-image: url(img/think_fast.jpg); }
+.caja_6 { background-image: url(img/josh_hutcherson_whistle.jpg); }
+.caja_7 { background-image: url(img/mr\ beast.jpg); }
+.caja_8 { background-image: url(img/Troll\ face.png); }
+.caja_9 { background-image: url(img/smurf.jpg); }
+.caja_10 { background-image: url(img/cheems_eterno.jpg); }
+.caja_11 { background-image: url(img/gato_serio.jpg); }
+.caja_12 { background-image: url(img/Perro_sarambabiche.jpg); }
